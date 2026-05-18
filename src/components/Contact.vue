@@ -46,7 +46,7 @@
           </p>
 
           <h3 class="text-xl font-bold text-[#4b2e1f]">
-            Madiun, Indonesia
+            Yogyakarta, Indonesia
           </h3>
 
         </div>

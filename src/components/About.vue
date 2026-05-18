@@ -58,7 +58,7 @@
 
           <div class="bg-[#f5e6d3] p-6 rounded-3xl">
             <h4 class="text-3xl font-black text-[#4b2e1f] mb-2">
-              50+
+              More
             </h4>
 
             <p class="text-gray-600">
